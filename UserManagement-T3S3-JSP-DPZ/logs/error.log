@@ -1,0 +1,6 @@
+2025-07-17 13:23:36 ERROR sample.controllers.AddController - Error at AddController: java.lang.NullPointerException
+2025-07-17 13:24:20 ERROR sample.controllers.AddController - Error at AddController: java.lang.NullPointerException
+2025-07-17 13:24:25 ERROR sample.controllers.AddController - Error at AddController: java.lang.NullPointerException
+2025-07-17 13:24:50 ERROR sample.controllers.AddController - Error at AddController: java.lang.NullPointerException
+2025-07-17 13:31:26 ERROR sample.controllers.AddController - Error at AddController: java.lang.NullPointerException
+2025-07-17 13:33:50 ERROR sample.controllers.AddController - Error at AddController: java.lang.NullPointerException
